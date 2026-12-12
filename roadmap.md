@@ -1,0 +1,17 @@
+# Unity ITI completion
+- [x] Extend the home page to match the existing hero template.
+- [x] Complete About, Courses, Facilities, Gallery, Admission, Disclosure and Contact pages using original content.
+- [x] Connect navigation, prospectus and contact actions; verify desktop and phone layouts.
+- [x] Rename "Trades" to "Courses" site-wide (page, nav, labels, form, tables) and rewrite copy in plain English.
+- [x] Remove the header top strip (phone numbers and useful links) and hide the Lovable badge.
+- [x] Replace the hero wording with "Learn Skills. Build Your Future." plus the new paragraph and admissions line.
+- [x] Add an animated "Affiliated and recognised" strip under the header: NCVT affiliation, Ministry of Skill Development, Craftsmen Training Scheme, Accredited centre.
+- [x] Use the four official logo images from the original Unity ITI website.
+- [x] Match the linked reference website’s colors, page styling and admission links; verify desktop and phone layouts.
+- [x] Make the mobile logo bar slimmer and show the same labels as desktop.
+- [x] Display gallery photos above the logo bar across the whole screen.
+- [x] Ensure Apply now lands directly at the application form.
+- [x] Motion brief: glass cut-out "UNITY ITI" intro, hero light, 1995 photo numerals, card border trace, workshop-window photos.
+- [x] Apply and verify the site-wide sleek dark theme while preserving content, photos and existing flows.
+- [x] Place and verify the optimized edge-to-edge campus video between the About and practical learning sections without covering the logo rail.
+- [x] Move the desktop campus video into a compact card stacked above the campus photo in the About section, keeping the full-width band on phones.
