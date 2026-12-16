@@ -129,7 +129,7 @@ export function HomeSections() {
             src: civil.url,
             alt: "Civil drafting model"
           }].map(p => <Link to="/gallery" key={p.src}><img src={p.src} alt={tr(p.alt)} loading="lazy" /><span>{tr(p.alt)}<ArrowUpRight /></span></Link>)}</div></div></section>
-    <section className="section wrap notice-section"><div><p className="eyebrow">{tr("05 / NOTICE BOARD")}</p><h2>{tr("Unity ki")}<br />{tr("latest updates.")}</h2></div><div>{fallbackNotices.map(n => <article className="notice" key={n.id}><span>{tr("ADMISSIONS")}</span><h3>{bi(n.title)}</h3><p>{bi(n.body)}</p><Link className="text-link" to="/admission">{tr("Admission details ")}<ArrowRight /></Link></article>)}</div></section><AdmissionBand /></>;
+    <section className="section wrap notice-section"><div><p className="eyebrow">{tr("05 / NOTICE BOARD")}</p><h2>{tr("Unity ki")} <br />{tr("latest updates.")}</h2></div><div>{fallbackNotices.map(n => <article className="notice" key={n.id}><span>{tr("ADMISSIONS")}</span><h3>{bi(n.title)}</h3><p>{bi(n.body)}</p><Link className="text-link" to="/admission">{tr("Admission details ")}<ArrowRight /></Link></article>)}</div></section><AdmissionBand /></>;
 }
 export function AboutPage() {
   const {

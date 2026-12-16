@@ -22,7 +22,7 @@
 .trust-theme:hover { background: var(--orange); border-color: var(--orange); color: var(--on-orange); transform: scale(1.08); }
 .trust-theme:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 .trust-lang { font-family: inherit; font-size: 13px; font-weight: 700; letter-spacing: 0; line-height: 1; }
-@media (max-width: 760px) { .trust-floating { left: 10px; bottom: 14px; top: auto; transform: none; flex-direction: row; } .trust-theme { width: 34px; height: 34px; } }
+@media (max-width: 760px) { .trust-floating { left: auto; right: 10px; top: 76px; bottom: auto; transform: none; flex-direction: column; } .trust-theme { width: 34px; height: 34px; } }
 .fact-strip { background: linear-gradient(120deg, var(--blue-soft), var(--green-soft) 55%, var(--orange-soft)); border-block: 1px solid var(--line); }
 .fact-strip .wrap { display: grid; grid-template-columns: repeat(4,1fr); padding-block: 32px; gap: 24px; }
 .fact-strip strong { font-family: var(--display); font-size: 38px; font-weight: 850; display: block; line-height: 1.2; color: var(--blue); }
