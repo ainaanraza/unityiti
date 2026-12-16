@@ -27,7 +27,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const HERO_VIDEO_SRC = "/media/videos/WhatsApp%20Video%202026-12-12%20at%206.28.24%20PM.mp4";
+const HERO_VIDEO_SRC = "/media/videos/Win%20Technical%20AI%20Add%20Final.mp4";
 const HERO_FALLBACK_SRC = "/media/hero-front-1920.webp";
 
 type FloatingCard = {
